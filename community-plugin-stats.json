@@ -46,11 +46,11 @@
     "1.1.0": 195,
     "1.0.1": 26,
     "1.0.0": 13,
-    "downloads": 1193,
+    "downloads": 1195,
     "updated": 1783359542000,
     "size": 2181,
     "1.1.1": 658,
-    "1.2.0": 301
+    "1.2.0": 303
   },
   "typora-community-plugin.codeblock-highlight-mapper": {
     "1.1.1": 10,
@@ -99,7 +99,7 @@
     "1.2.0": 47,
     "1.1.0": 14,
     "1.0.0": 14,
-    "downloads": 1773,
+    "downloads": 1776,
     "updated": 1793808670000,
     "1.5.2": 46,
     "1.6.0": 65,
@@ -114,14 +114,14 @@
     "1.13.0": 188,
     "1.12.0": 64,
     "1.13.1": 186,
-    "1.13.2": 115
+    "1.13.2": 118
   },
   "typora-community-plugin.csv": {
     "size": 29920,
     "1.0.0": 2,
-    "downloads": 31,
+    "downloads": 33,
     "updated": 1791279268000,
-    "1.0.1": 29
+    "1.0.1": 31
   },
   "typora-community-plugin.darkmode": {
     "1.1.0": 18,
@@ -169,9 +169,9 @@
   },
   "typora-community-plugin.git": {
     "size": 12056,
-    "1.0.1": 33,
+    "1.0.1": 34,
     "1.0.0": 0,
-    "downloads": 33,
+    "downloads": 34,
     "updated": 1789280245000
   },
   "typora-community-plugin.image-location": {
@@ -219,8 +219,8 @@
   },
   "typora-community-plugin.mini-outline": {
     "size": 7684,
-    "1.0.0": 60,
-    "downloads": 60,
+    "1.0.0": 61,
+    "downloads": 61,
     "updated": 1789653877000
   },
   "typora-community-plugin.note-refactor": {
@@ -237,7 +237,7 @@
     "1.0.2": 11,
     "1.0.1": 3,
     "1.0.0": 6,
-    "downloads": 371,
+    "downloads": 372,
     "updated": 1783404641000,
     "1.1.4": 7,
     "1.1.3": 7,
@@ -246,7 +246,7 @@
     "1.1.5": 158,
     "size": 4746,
     "1.1.7": 34,
-    "1.2.0": 69
+    "1.2.0": 70
   },
   "typora-community-plugin.statistics": {
     "size": 5242,
@@ -407,19 +407,19 @@
   "prisant-labs.outline-view": {
     "size": 32840,
     "0.2.1": 7,
-    "downloads": 68,
+    "downloads": 69,
     "updated": 1793319905000,
     "0.3.0": 5,
     "0.3.1": 11,
     "0.3.2": 9,
     "0.4.0": 16,
-    "0.4.1": 20
+    "0.4.1": 21
   },
   "prisant-labs.favorite-folders-files": {
     "size": 57811,
     "0.1.1": 8,
     "0.1.0": 4,
-    "downloads": 56,
+    "downloads": 57,
     "updated": 1795487666000,
     "0.1.2": 2,
     "0.1.3": 7,
@@ -427,7 +427,7 @@
     "0.3.0": 8,
     "0.2.0": 2,
     "0.4.0": 11,
-    "0.5.0": 6
+    "0.5.0": 7
   },
   "AlexShyXie.resource-manager": {
     "size": 24707,
