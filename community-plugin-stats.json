@@ -46,11 +46,11 @@
     "1.1.0": 195,
     "1.0.1": 26,
     "1.0.0": 13,
-    "downloads": 1195,
+    "downloads": 1197,
     "updated": 1783359542000,
     "size": 2181,
     "1.1.1": 658,
-    "1.2.0": 303
+    "1.2.0": 305
   },
   "typora-community-plugin.codeblock-highlight-mapper": {
     "1.1.1": 10,
@@ -99,7 +99,7 @@
     "1.2.0": 47,
     "1.1.0": 14,
     "1.0.0": 14,
-    "downloads": 1776,
+    "downloads": 1778,
     "updated": 1793808670000,
     "1.5.2": 46,
     "1.6.0": 65,
@@ -114,7 +114,7 @@
     "1.13.0": 188,
     "1.12.0": 64,
     "1.13.1": 186,
-    "1.13.2": 118
+    "1.13.2": 120
   },
   "typora-community-plugin.csv": {
     "size": 29920,
@@ -184,13 +184,13 @@
     "size": 1484
   },
   "typora-community-plugin.image-viewer": {
-    "downloads": 407,
+    "downloads": 408,
     "updated": 1757254714000,
     "1.0.2": 36,
     "1.0.0": 5,
     "1.0.3": 112,
     "size": 15985,
-    "1.0.4": 254
+    "1.0.4": 255
   },
   "typora-community-plugin.kanban": {
     "size": 37420,
@@ -300,12 +300,12 @@
     "updated": 1746532996000
   },
   "typora-community-plugin.wavedrom": {
-    "1.0.0": 70,
-    "downloads": 183,
+    "1.0.0": 71,
+    "downloads": 188,
     "updated": 1791139570000,
     "size": 16309,
     "1.1.0": 103,
-    "1.1.1": 10
+    "1.1.1": 14
   },
   "typora-community-plugin.wikilink": {
     "1.1.7": 65,
@@ -405,15 +405,16 @@
     "1.0.11": 3
   },
   "prisant-labs.outline-view": {
-    "size": 32840,
+    "size": 34222,
     "0.2.1": 7,
-    "downloads": 69,
-    "updated": 1793319905000,
+    "downloads": 72,
+    "updated": 1796342478000,
     "0.3.0": 5,
     "0.3.1": 11,
     "0.3.2": 9,
     "0.4.0": 16,
-    "0.4.1": 21
+    "0.4.1": 21,
+    "0.4.2": 3
   },
   "prisant-labs.favorite-folders-files": {
     "size": 57811,
