@@ -343,7 +343,7 @@
   },
   "util6.markmapplus": {
     "size": 941785,
-    "v1.6.9": 56,
+    "v1.6.9": 57,
     "v1.6.8": 1,
     "v1.6.7": 73,
     "v1.6.4": 4,
@@ -357,7 +357,7 @@
     "v1.1.0": 6,
     "v1.0.3": 1,
     "v1.0.1": 1,
-    "downloads": 184,
+    "downloads": 185,
     "updated": 1776236479000
   },
   "typora-community-plugin.git-sync": {
@@ -380,9 +380,9 @@
   },
   "n7tequila.typora-plugin-plantuml": {
     "size": 4979,
-    "downloads": 24,
+    "downloads": 25,
     "updated": 1786610444000,
-    "v0.1.2": 24
+    "v0.1.2": 25
   },
   "n7tequila.typora-plugin-splitwindow": {
     "size": 4387,
@@ -407,14 +407,14 @@
   "prisant-labs.outline-view": {
     "size": 34222,
     "0.2.1": 7,
-    "downloads": 72,
+    "downloads": 73,
     "updated": 1796342478000,
     "0.3.0": 5,
     "0.3.1": 11,
     "0.3.2": 9,
     "0.4.0": 16,
     "0.4.1": 21,
-    "0.4.2": 3
+    "0.4.2": 4
   },
   "prisant-labs.favorite-folders-files": {
     "size": 57811,
