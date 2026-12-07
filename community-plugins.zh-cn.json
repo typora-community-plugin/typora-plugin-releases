@@ -585,5 +585,17 @@
       "linux",
       "darwin"
     ]
+  },
+  {
+    "id": "markdown-comments.markdown-comments",
+    "name": "Markdown Comments",
+    "author": "Markdown Comments Contributors",
+    "description": "Typora 中 Markdown 文档的内联评论，使用 Markdown Comments 格式。",
+    "repo": "markdown-comments/markdown-comments",
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   }
 ]
