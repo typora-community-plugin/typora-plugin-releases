@@ -398,5 +398,13 @@
     "description": "Visual HTML table editing with merged cells and more.",
     "repo": "hazuki-keatsu/typora-enhanced-table",
     "platforms": ["win32", "linux", "darwin"]
+  },
+  {
+    "id": "markdown-comments.markdown-comments",
+    "name": "Markdown Comments",
+    "author": "Markdown Comments Contributors",
+    "description": "Inline commenting for Markdown documents in Typora, using the Markdown Comments format.",
+    "repo": "markdown-comments/markdown-comments",
+    "platforms": ["win32", "linux", "darwin"]
   }
 ]
