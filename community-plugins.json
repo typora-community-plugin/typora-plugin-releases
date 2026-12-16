@@ -406,5 +406,12 @@
     "description": "Inline commenting for Markdown documents in Typora, using the Markdown Comments format.",
     "repo": "markdown-comments/markdown-comments",
     "platforms": ["win32", "linux", "darwin"]
+  },
+  {
+    "id": "tai-jing-jian.typora-plugin-md-format",
+    "name": "Markdown Format",
+    "description": "A plugin for formatting Markdown files in Typora.",
+    "repo": "tai-jing-jian/typora-plugin-md-format",
+    "platforms": ["win32", "linux", "darwin"]
   }
 ]
