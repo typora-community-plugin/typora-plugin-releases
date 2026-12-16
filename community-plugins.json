@@ -5,7 +5,11 @@
     "author": "BianJi777",
     "description": "Paste AI-chat formulas (ChatGPT, DeepSeek, Gemini) into Typora as LaTeX — keeps tables, $$ blocks and undo.",
     "repo": "BianJi777/PasteLaTeX",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.abcjs",
@@ -13,7 +17,11 @@
     "author": "plylrnsdy",
     "description": "Use ABC music notation in codeblock.",
     "repo": "typora-community-plugin/typora-plugin-abcjs",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.callout",
@@ -21,7 +29,11 @@
     "author": "plylrnsdy",
     "description": "Support Obsidian-like Callout `> [!type]`.",
     "repo": "typora-community-plugin/typora-plugin-callout",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.chat",
@@ -29,7 +41,11 @@
     "author": "plylrnsdy",
     "description": "Chat about your note with AI.",
     "repo": "typora-community-plugin/typora-plugin-chat",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.codeblock-copy-button",
@@ -37,7 +53,11 @@
     "author": "plylrnsdy",
     "description": "Add a copy button to each codeblock's top-right corner.",
     "repo": "typora-community-plugin/typora-plugin-codeblock-copy-button",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.codeblock-highlight-mapper",
@@ -45,7 +65,11 @@
     "author": "plylrnsdy",
     "description": "Map language A to language B for highlighting it.",
     "repo": "typora-community-plugin/typora-plugin-codeblock-highlight-mapper",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.codeblock-previewer-plus",
@@ -53,7 +77,11 @@
     "author": "plylrnsdy",
     "description": "Open rendered codeblock previews (e.g. Mermaid) in a floating window with zoom and drag.",
     "repo": "typora-community-plugin/typora-plugin-codeblock-previewer-plus",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.codeblock-runner",
@@ -61,7 +89,11 @@
     "author": "plylrnsdy",
     "description": "Run Bash / C / C# / C++ / Crystal / Dart / Go / Haskell / HTML / Java / JavaScript / Julia / Kotlin / Lua / Node.js / PHP / PowerShell / Python / Python 2 / R / Rust / Swift / TypeScript / V / Zig code blocks in Typora.",
     "repo": "typora-community-plugin/typora-plugin-codeblock-runner",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.code-folding",
@@ -69,7 +101,11 @@
     "author": "plylrnsdy",
     "description": "Make your codes foldable.",
     "repo": "typora-community-plugin/typora-plugin-code-folding",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.collapsible-section",
@@ -77,7 +113,11 @@
     "author": "plylrnsdy",
     "description": "Fold/unfold markdown section. Supports Heading, Nested list, Codeblock, Table, Quoteblock, Callout.",
     "repo": "typora-community-plugin/typora-plugin-collapsible-section",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.csv",
@@ -85,7 +125,11 @@
     "author": "plylrnsdy",
     "description": "View and edit .csv / .tsv files as a visual table.",
     "repo": "typora-community-plugin/typora-plugin-csv",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.darkmode",
@@ -93,7 +137,11 @@
     "author": "plylrnsdy",
     "description": "General dark mode for any theme.",
     "repo": "typora-community-plugin/typora-plugin-darkmode",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.file-icon",
@@ -101,7 +149,10 @@
     "author": "plylrnsdy",
     "description": "Show different icon for different file type in file tree.",
     "repo": "typora-community-plugin/typora-plugin-file-icon",
-    "platforms": ["win32", "linux"]
+    "platforms": [
+      "win32",
+      "linux"
+    ]
   },
   {
     "id": "typora-community-plugin.footnotes",
@@ -109,7 +160,11 @@
     "author": "plylrnsdy",
     "description": "Footnote marker suggestion & Re-index the numerical footnotes.",
     "repo": "typora-community-plugin/typora-plugin-footnotes",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.front-matter",
@@ -117,7 +172,11 @@
     "author": "plylrnsdy",
     "description": "Auto edit front matter, support created-time & updated-time.",
     "repo": "typora-community-plugin/typora-plugin-front-matter",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.git",
@@ -125,7 +184,10 @@
     "author": "plylrnsdy",
     "description": "A Git sidebar for Typora: view and stage/unstage files.",
     "repo": "typora-community-plugin/typora-plugin-git",
-    "platforms": ["win32", "linux"]
+    "platforms": [
+      "win32",
+      "linux"
+    ]
   },
   {
     "id": "typora-community-plugin.image-location",
@@ -133,7 +195,11 @@
     "author": "plylrnsdy",
     "description": "Resolve image's location relative to vault's root.",
     "repo": "typora-community-plugin/typora-plugin-image-location",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.image-viewer",
@@ -141,7 +207,11 @@
     "author": "plylrnsdy",
     "description": "View all the images in the current Markdown.",
     "repo": "typora-community-plugin/typora-plugin-image-viewer",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.kanban",
@@ -149,7 +219,11 @@
     "author": "plylrnsdy",
     "description": "Render Markdown files as an interactive Kanban board.",
     "repo": "typora-community-plugin/typora-plugin-kanban",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.markmap",
@@ -157,7 +231,11 @@
     "author": "plylrnsdy",
     "description": "Use Markmap in Typora.",
     "repo": "typora-community-plugin/typora-plugin-markmap",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.mini-outline",
@@ -165,7 +243,11 @@
     "author": "plylrnsdy",
     "description": "Displays a floating outline bubble on the right side of the editor.",
     "repo": "typora-community-plugin/typora-plugin-mini-outline",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.note-refactor",
@@ -173,7 +255,10 @@
     "author": "plylrnsdy",
     "description": "Extract selection to new file.",
     "repo": "typora-community-plugin/typora-plugin-note-refactor",
-    "platforms": ["win32", "linux"]
+    "platforms": [
+      "win32",
+      "linux"
+    ]
   },
   {
     "id": "typora-community-plugin.note-snippets",
@@ -181,7 +266,11 @@
     "author": "plylrnsdy",
     "description": "Use slash command to autocomplete note snippets.",
     "repo": "typora-community-plugin/typora-plugin-note-snippets",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.statistics",
@@ -189,7 +278,10 @@
     "author": "plylrnsdy",
     "description": "Display document statistics.",
     "repo": "typora-community-plugin/typora-plugin-statistics",
-    "platforms": ["win32", "linux"]
+    "platforms": [
+      "win32",
+      "linux"
+    ]
   },
   {
     "id": "typora-community-plugin.styled-text",
@@ -197,7 +289,11 @@
     "author": "plylrnsdy",
     "description": "Decorate the text matching RegExp.",
     "repo": "typora-community-plugin/typora-plugin-styled-text",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.tag",
@@ -205,7 +301,11 @@
     "author": "plylrnsdy",
     "description": "Support tag like `#tag`.",
     "repo": "typora-community-plugin/typora-plugin-tag",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.templater",
@@ -213,7 +313,11 @@
     "author": "plylrnsdy",
     "description": "Create note by templater.",
     "repo": "typora-community-plugin/typora-plugin-templater",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.trigger",
@@ -221,7 +325,11 @@
     "author": "plylrnsdy",
     "description": "When the event occurs, commands are executed automatically.",
     "repo": "typora-community-plugin/typora-plugin-trigger",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.wavedrom",
@@ -229,7 +337,11 @@
     "author": "plylrnsdy",
     "description": "Use WaveDrom in Typora",
     "repo": "typora-community-plugin/typora-plugin-wavedrom",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.wikilink",
@@ -237,7 +349,11 @@
     "author": "plylrnsdy",
     "description": "Support wikilink like `[[wikilink]]`.",
     "repo": "typora-community-plugin/typora-plugin-wikilink",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.md-padding",
@@ -245,15 +361,23 @@
     "author": "SukiEva",
     "description": "Format Markdown content with padding.",
     "repo": "SukiEva/typora-plugin-md-padding",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
-    {
+  {
     "id": "typora-community-plugin.githubpusher",
     "name": "Github Pusher",
     "author": "Veik",
     "description": "Push your Markdown files from Typora directly to a GitHub repository.",
     "repo": "Veikkkk/typora-plugin-push-to-github",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "util6.markmapplus",
@@ -261,7 +385,11 @@
     "author": "util6",
     "description": "Use Markmap in Typora.",
     "repo": "util6/typora-plugin-markmap-plus",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.git-sync",
@@ -269,15 +397,22 @@
     "description": "Git sync plugin for typora.",
     "author": "tai-jing-jian",
     "repo": "tai-jing-jian/typora-plugin-git-sync",
-    "platforms": ["win32", "linux"]
-  }  ,
+    "platforms": [
+      "win32",
+      "linux"
+    ]
+  },
   {
     "id": "typora-community-plugin.updated-footer",
     "name": "Updated Footer",
     "author": "Runwang Guo",
     "description": "Show a stable last-updated footer at the bottom of editor.",
     "repo": "RunwangGuo/typora-plugin-updated-footer",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "typora-community-plugin.hide-assets-folder",
@@ -285,7 +420,11 @@
     "author": "RunwangGuo",
     "description": "Hide folders ending with .assets in Typora sidebar.",
     "repo": "RunwangGuo/typora-plugin-hide-assets-folder",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "n7tequila.typora-plugin-plantuml",
@@ -293,7 +432,11 @@
     "author": "n7tequila",
     "description": "Preview PlantUML code blocks in Typora.",
     "repo": "n7tequila/typora-plugin-plantuml",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "n7tequila.typora-plugin-splitwindow",
@@ -301,7 +444,11 @@
     "author": "n7tequila",
     "description": "Split the current Typora document into independently scrollable panes.",
     "repo": "n7tequila/typora-plugin-splitwindow",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "n7tequila.typora-plugin-cn-math-notation",
@@ -309,7 +456,11 @@
     "author": "n7tequila",
     "description": "Draw Chinese school math notation in math blocks: vertical arithmetic, step-by-step equations, short division, factor trees and more.",
     "repo": "n7tequila/typora-plugin-cn-math-notation",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "citizenyolo.chatgpt-details",
@@ -317,7 +468,9 @@
     "author": "Citizenyolo",
     "description": "Restores collapsible nested details blocks in Codex Markdown exports opened in Typora.",
     "repo": "Citizenyolo/typora-plugin-chatgpt-details",
-    "platforms": ["darwin"]
+    "platforms": [
+      "darwin"
+    ]
   },
   {
     "id": "prisant-labs.outline-view",
@@ -325,7 +478,10 @@
     "author": "Prisant Labs",
     "description": "A synchronized document outline for Typora's right workspace dock.",
     "repo": "prisant-labs/typora-plugin-outline-view",
-    "platforms": ["win32", "darwin"]
+    "platforms": [
+      "win32",
+      "darwin"
+    ]
   },
   {
     "id": "prisant-labs.favorite-folders-files",
@@ -333,7 +489,10 @@
     "author": "Prisant Labs",
     "description": "Keep favorite folders and Markdown files within reach in Typora.",
     "repo": "prisant-labs/typora-plugin-favorite-folders-files",
-    "platforms": ["win32", "darwin"]
+    "platforms": [
+      "win32",
+      "darwin"
+    ]
   },
   {
     "id": "AlexShyXie.resource-manager",
@@ -341,7 +500,11 @@
     "author": "AlexShyXie",
     "description": "Scan the mounted folder: find resources that are NOT referenced by any Markdown, and references whose local files are MISSING.",
     "repo": "AlexShyXie/resource-manager-for-typora-community-plugin",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "AlexShyXie.markdown-export",
@@ -349,7 +512,11 @@
     "author": "AlexShyXie",
     "description": "Export the current markdown file with its local attachments (images etc.) to any folder: collects referenced files into a configurable sub-folder (images / vx_images / assets ...) and rewrites the links. Understands ![](uri), <img src> and ![[wikilink]].",
     "repo": "AlexShyXie/markdown-export-for-typora-community-plugin",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "AlexShyXie.bibtex-citation",
@@ -357,7 +524,9 @@
     "author": "AlexShyXie",
     "description": "Insert citations from local BibTeX files: search keys/titles/authors/years/journals/DOIs via @query (bracket or narrative) with highlighted suggestions, and render citations + bibliography from a single local CSL file.",
     "repo": "AlexShyXie/typora-plugin-bibtex-citation",
-    "platforms": ["win32"]
+    "platforms": [
+      "win32"
+    ]
   },
   {
     "id": "typora-plugin-pikchr",
@@ -365,7 +534,11 @@
     "author": "OnionStar0325",
     "description": "Render Pikchr diagrams in Typora in real-time with WebAssembly engine.",
     "repo": "OnionStar0325/typora-plugin-pikchr",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "AlexShyXie.criticmarkup-review",
@@ -373,7 +546,9 @@
     "author": "AlexShyXie",
     "description": "Criticmarkup Review for Typora",
     "repo": "AlexShyXie/typora-criticmarkup-review",
-    "platforms": ["win32"]
+    "platforms": [
+      "win32"
+    ]
   },
   {
     "id": "AlexShyXie.callout-copy-button",
@@ -381,7 +556,11 @@
     "author": "AlexShyXie",
     "description": "Add copy buttons to callout. Three independent toggles: select the whole callout, copy the body as plain text, copy the body as Markdown",
     "repo": "AlexShyXie/typora-callout-copy-buttons",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "hazuki-keatsu.pele",
@@ -389,7 +568,11 @@
     "author": "hazuki-keatsu",
     "description": "Render Mermaid diagrams with Pele.",
     "repo": "hazuki-keatsu/typora-pele",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "hazuki-keatsu.enhanced-table",
@@ -397,7 +580,11 @@
     "author": "hazuki-keatsu",
     "description": "Visual HTML table editing with merged cells and more.",
     "repo": "hazuki-keatsu/typora-enhanced-table",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   },
   {
     "id": "markdown-comments.markdown-comments",
@@ -405,6 +592,21 @@
     "author": "Markdown Comments Contributors",
     "description": "Inline commenting for Markdown documents in Typora, using the Markdown Comments format.",
     "repo": "markdown-comments/markdown-comments",
-    "platforms": ["win32", "linux", "darwin"]
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
+  },
+  {
+    "id": "tai-jing-jian.typora-plugin-md-format",
+    "name": "Markdown Format",
+    "description": "A plugin for formatting Markdown files in Typora.",
+    "repo": "tai-jing-jian/typora-plugin-md-format",
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   }
 ]

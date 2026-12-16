@@ -597,5 +597,16 @@
       "linux",
       "darwin"
     ]
+  },
+  {
+    "id": "tai-jing-jian.typora-plugin-md-format",
+    "name": "Markdown Format",
+    "description": "Ein Plugin zur Formatierung von Markdown-Dateien in Typora.",
+    "repo": "tai-jing-jian/typora-plugin-md-format",
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   }
 ]
