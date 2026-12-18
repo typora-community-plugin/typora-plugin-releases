@@ -12,11 +12,11 @@
   },
   "typora-community-plugin.abcjs": {
     "1.1.0": 187,
-    "downloads": 231,
+    "downloads": 232,
     "updated": 1791138367000,
     "size": 143420,
     "1.2.0": 31,
-    "1.2.1": 13
+    "1.2.1": 14
   },
   "typora-community-plugin.callout": {
     "1.1.2": 36,
@@ -46,11 +46,11 @@
     "1.1.0": 195,
     "1.0.1": 26,
     "1.0.0": 13,
-    "downloads": 1212,
+    "downloads": 1214,
     "updated": 1783359542000,
     "size": 2181,
     "1.1.1": 658,
-    "1.2.0": 320
+    "1.2.0": 322
   },
   "typora-community-plugin.codeblock-highlight-mapper": {
     "1.1.1": 10,
@@ -69,14 +69,14 @@
   "typora-community-plugin.codeblock-previewer-plus": {
     "size": 8027,
     "1.0.1": 5,
-    "downloads": 108,
+    "downloads": 109,
     "updated": 1792508780000,
     "1.0.2": 5,
     "1.3.2": 5,
     "1.0.0": 0,
     "1.3.3": 17,
     "1.3.5": 13,
-    "1.3.6": 63
+    "1.3.6": 64
   },
   "typora-community-plugin.codeblock-runner": {
     "size": 73772,
@@ -86,11 +86,11 @@
   },
   "typora-community-plugin.code-folding": {
     "1.0.0": 82,
-    "downloads": 672,
+    "downloads": 673,
     "updated": 1760342982000,
     "size": 12589,
     "1.0.2": 195,
-    "1.0.4": 395
+    "1.0.4": 396
   },
   "typora-community-plugin.collapsible-section": {
     "1.4.1": 17,
@@ -99,7 +99,7 @@
     "1.2.0": 48,
     "1.1.0": 14,
     "1.0.0": 14,
-    "downloads": 1814,
+    "downloads": 1819,
     "updated": 1793808670000,
     "1.5.2": 46,
     "1.6.0": 65,
@@ -114,14 +114,14 @@
     "1.13.0": 188,
     "1.12.0": 64,
     "1.13.1": 186,
-    "1.13.2": 155
+    "1.13.2": 160
   },
   "typora-community-plugin.csv": {
     "size": 29920,
     "1.0.0": 2,
-    "downloads": 40,
+    "downloads": 41,
     "updated": 1791279268000,
-    "1.0.1": 38
+    "1.0.1": 39
   },
   "typora-community-plugin.darkmode": {
     "1.1.0": 18,
@@ -135,10 +135,10 @@
   "typora-community-plugin.file-icon": {
     "1.0.1": 302,
     "1.0.0": 5,
-    "downloads": 404,
+    "downloads": 405,
     "updated": 1783403341000,
     "size": 3621,
-    "1.2.1": 97
+    "1.2.1": 98
   },
   "typora-community-plugin.footnotes": {
     "1.0.1": 2,
@@ -169,9 +169,9 @@
   },
   "typora-community-plugin.git": {
     "size": 12056,
-    "1.0.1": 35,
+    "1.0.1": 38,
     "1.0.0": 0,
-    "downloads": 35,
+    "downloads": 38,
     "updated": 1789280245000
   },
   "typora-community-plugin.image-location": {
@@ -196,15 +196,15 @@
     "size": 37420,
     "1.0.1": 1,
     "1.0.0": 0,
-    "downloads": 29,
+    "downloads": 30,
     "updated": 1791278715000,
     "1.1.2": 2,
     "1.1.8": 2,
-    "1.1.9": 24
+    "1.1.9": 25
   },
   "typora-community-plugin.markmap": {
     "1.0.0": 86,
-    "downloads": 481,
+    "downloads": 482,
     "updated": 1783362902000,
     "size": 920855,
     "1.1.0": 10,
@@ -215,12 +215,12 @@
     "1.2.0": 3,
     "1.1.4": 4,
     "1.2.2": 159,
-    "1.3.0": 96
+    "1.3.0": 97
   },
   "typora-community-plugin.mini-outline": {
     "size": 7684,
-    "1.0.0": 65,
-    "downloads": 65,
+    "1.0.0": 66,
+    "downloads": 66,
     "updated": 1789653877000
   },
   "typora-community-plugin.note-refactor": {
@@ -314,7 +314,7 @@
     "1.1.1": 7,
     "1.0.1": 9,
     "1.0.0": 7,
-    "downloads": 488,
+    "downloads": 489,
     "updated": 1791194632000,
     "1.2.0": 242,
     "size": 8698,
@@ -323,7 +323,7 @@
     "1.6.1": 21,
     "1.6.0": 2,
     "1.6.2": 2,
-    "1.6.3": 53
+    "1.6.3": 54
   },
   "typora-community-plugin.md-padding": {
     "size": 9511,
