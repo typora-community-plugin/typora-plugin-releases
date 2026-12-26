@@ -413,5 +413,13 @@
     "description": "A plugin for formatting Markdown files in Typora.",
     "repo": "tai-jing-jian/typora-plugin-md-format",
     "platforms": ["win32", "linux", "darwin"]
+  },
+    {
+    "id": "mr-garfy.git-autosync",
+    "name": "Git Auto Sync",
+    "author": "Mr-Garfy",
+    "description": "Automatically pull on Typora startup and commit & push notes to a remote Git branch on save, with per-folder sync scope.",
+    "repo": "Mr-Garfy/Git-Auto-Sync",
+    "platforms": ["win32", "linux", "darwin"]
   }
 ]
