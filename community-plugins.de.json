@@ -608,5 +608,17 @@
       "linux",
       "darwin"
     ]
+  },
+  {
+    "id": "mr-garfy.git-autosync",
+    "name": "Git Auto Sync",
+    "author": "Mr-Garfy",
+    "description": "Automatisches Pull bei Typora-Start und Commit & Push von Notizen zu einem Remote-Git-Branch beim Speichern, mit synchronisierbarem Bereich pro Ordner.",
+    "repo": "Mr-Garfy/Git-Auto-Sync",
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   }
 ]

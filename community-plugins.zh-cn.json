@@ -608,5 +608,17 @@
       "linux",
       "darwin"
     ]
+  },
+  {
+    "id": "mr-garfy.git-autosync",
+    "name": "Git Auto Sync",
+    "author": "Mr-Garfy",
+    "description": "在Typora启动时自动拉取笔记，并在保存时将笔记提交并推送至远程Git分支，支持按文件夹同步范围。",
+    "repo": "Mr-Garfy/Git-Auto-Sync",
+    "platforms": [
+      "win32",
+      "linux",
+      "darwin"
+    ]
   }
 ]
